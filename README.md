@@ -2,7 +2,7 @@
 
 An enterprise-grade relational database system engineered in **Microsoft SQL Server (T-SQL)** to manage multi-branch apparel retail operations, real-time Point-of-Sale (POS) billing, warehouse inventory synchronization, and automated stock-replenishment alerts.
 
-## 🏗️ Architecture & Key Engineering Features
+##  Architecture & Key Engineering Features
 
 1. **Normalized Relational Schema (3NF):**
    - Tracks central HQ warehouses and distributed retail store branches (including branch subnet metadata for IT asset tracking).
@@ -15,7 +15,7 @@ An enterprise-grade relational database system engineered in **Microsoft SQL Ser
 4. **Executive Analytical Reporting (`vw_BranchSalesPerformance`):**
    - Utilizes Common Table Expressions (CTEs) and Window Functions (`DENSE_RANK()`) to compute net revenue, Cost of Goods Sold (COGS), gross profit margins, and branch rankings.
 
-## 🚀 How to Run
+##  How to Run
 1. Open **SQL Server Management Studio (SSMS)**.
 2. Open and execute `01_Retail_ERP_Database_Engine.sql`.
 3. Query `SELECT * FROM dbo.vw_BranchSalesPerformance;` and `SELECT * FROM dbo.LowStockAlerts;` to inspect the automated POS transaction and trigger results.
